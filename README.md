@@ -1,24 +1,20 @@
 <div align="center">
-  
-  <h1>Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px">, I'm ABDULLAH AL MAHMUD EMON</h1>
-  
-  <p>
-    <a href="https://github.com/emon6000">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=0e75b6&center=true&width=435&lines=A+passionate+Programmer+...;A+passionate+Developer+...;Always+learning+new+things!" alt="Typing Animation" />
-    </a>
-  </p>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=emon6000&label=Profile%20views&color=0e75b6&style=flat" alt="emon6000 profile views" />
-  </p>
-  
-  <p>
-    <a href="mailto:abdullahemon6377@gmail.com">
-      <img src="https://img.shields.io/badge/Email-abdullahemon6377%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://img.shields.io/badge/Fun_Fact-Watch_less_reels-lightgray?style=for-the-badge&logo=github&logoColor=white" alt="Fun Fact" />
-  </p>
-  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1e3a8a&height=190&section=header&text=Abdullah%20Al%20Mahmud%20Emon&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Competitive%20Programmer&descAlignY=58&descSize=18" alt="header" width="100%" />
+
+<a href="https://github.com/emon6000">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&height=40&lines=Building+full-stack+apps+with+React+%26+Node.js;Pupil+on+Codeforces+(max+1339);CSE+undergrad+%40+Comilla+University;Always+learning+new+things!" alt="Typing animation" />
+</a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=emon6000&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+
+<br><br>
+
+<a href="mailto:abdullahemon6377@gmail.com"><img src="https://img.shields.io/badge/Email-abdullahemon6377%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Fun_Fact-Watch_less_reels-334155?style=for-the-badge&logo=github&logoColor=white" alt="Fun Fact" />
+
 </div>
 
 ---
@@ -26,89 +22,88 @@
 <h3 align="center">📬 Connect with Me</h3>
 
 <p align="center">
-  <a href="https://twitter.com/abdem0n" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abdem0n" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/abdullah-al-mahmud-emon-b654b7243" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdullah-al-mahmud-emon-b654b7243" height="30" width="40" /></a>
-  <a href="https://fb.com/beastinthebank01" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="beastinthebank01" height="30" width="40" /></a>
-  <a href="https://instagram.com/emonthenoob" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="emonthenoob" height="30" width="40" /></a>
-  <a href="https://www.youtube.com/c/uckanxnxy0m4ndftpuiax-lq" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="uckanxnxy0m4ndftpuiax-lq" height="30" width="40" /></a>
-  <a href="https://www.codechef.com/users/emon6377" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="emon6377" height="30" width="40" /></a>
-  <a href="https://www.hackerrank.com/abdullahemon2sb" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="abdullahemon2sb" height="30" width="40" /></a>
-  <a href="https://codeforces.com/profile/abdem0n6377" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="abdem0n6377" height="30" width="40" /></a>
-  <a href="https://www.leetcode.com/abdullahemon6377" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="abdullahemon6377" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/abdullah-al-mahmud-emon-b654b7243"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/abdem0n"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://fb.com/beastinthebank01"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://instagram.com/emonthenoob"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/c/uckanxnxy0m4ndftpuiax-lq"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/abdem0n6377"><img src="https://img.shields.io/badge/Codeforces-Pupil_(max_1339)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://www.leetcode.com/abdullahemon6377"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/emon6377"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.hackerrank.com/abdullahemon2sb"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 </p>
 
 ---
-<h3 align="center">🚀 My Featured Projects</h3>
+
+<h3 align="center">🚀 Featured Projects</h3>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">Portfolio-project</h4>
-      <a href="https://portfolio-masud1.vercel.app/">
-        <img src="[LINK_TO_PROJECT_SCREENSHOT]" alt="portfolio-project" width="100%">
-      </a>
-      <p>A Normal front-end based portfolio Website for Universal Use. You can modify the codes and make your own Portfolio</p>
+      <h4 align="center"><a href="https://github.com/emon6000/PothikBondhuHajj_UmrahAgency">✈️ Pothik Bondhu</a></h4>
+      <p>Hajj & Umrah travel booking platform. Travelers browse packages with dynamic itineraries, track bookings by tracking ID (paid vs. remaining balance in BDT, visa milestones) and pay through a simulated bKash / Nagad / Rocket / Card flow.</p>
+      <p><b>Stack:</b> React · Node.js · Express · PostgreSQL (Supabase)</p>
+      <p align="center"><a href="https://pothik-bondhu-hajj-umrah-agency.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">Department-Portal</h4>
-      <a href="https://department-portal.onrender.com/">
-        <img src="[LINK_TO_PROJECT_SCREENSHOT]" alt="Department-Portal" width="100%">
-      </a>
-      <p>This is a ongoing Project on Departmental Portal. Where there will be student , teacher and admin log in features and the powers are given according to the Department..There is a readme in the repository for more details. /p>
+      <h4 align="center"><a href="https://github.com/emon6000/It_SMASH">🛒 It SMASH</a></h4>
+      <p>Bilingual (English/Bangla) e-commerce store with filtering, cart, wishlist, checkout and order tracking, plus a JWT-secured admin dashboard to manage products, orders, categories and reviews.</p>
+      <p><b>Stack:</b> React · Vite · Tailwind CSS · Node.js · Express · PostgreSQL</p>
+      <p align="center"><a href="https://it-smash.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/emon6000/CommuniCare">🤝 CommuniCare</a></h4>
+      <p>Community issue-reporting platform with resident, volunteer and admin roles: photo reports with urgency levels, community verification by voting, task dispatch and a volunteer leaderboard.</p>
+      <p><b>Stack:</b> PHP · MySQL (PDO) · Tailwind CSS · JavaScript</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/emon6000/English_Coach">🎙️ English Coach</a></h4>
+      <p>Local voice-first AI English assistant. Transcribes speech with Whisper, corrects grammar, falls back across multiple LLM providers and keeps daily summaries in SQLite for later recall.</p>
+      <p><b>Stack:</b> Python · FastAPI · faster-whisper · SQLite</p>
     </td>
   </tr>
 </table>
 
-<h3 align="center">🛠 My Tech Stack</h3>
+---
+
+<h3 align="center">🛠 Tech Stack</h3>
 
 <p align="center">
-  <strong>💻 Programming Languages</strong><br><br>
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
+  <b>💻 Languages</b><br><br>
+  <img src="https://skillicons.dev/icons?i=js,py,c,cpp,java,php&theme=dark" alt="Languages" />
 </p>
 
 <p align="center">
-  <strong>🌐 Web Development</strong><br><br>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/></a>
+  <b>🌐 Web Development</b><br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,jquery,nodejs,express,django&theme=dark" alt="Web" />
 </p>
 
 <p align="center">
-  <strong>💾 Databases</strong><br><br>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
+  <b>💾 Databases</b><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&theme=dark" alt="Databases" />
 </p>
 
 <p align="center">
-  <strong>🔧 Tools & Platforms</strong><br><br>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/></a>
-  <a href="https://unity.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/></a>
-  <a href="https://www.mathworks.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/></a>
+  <b>🔧 Tools & Platforms</b><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify,androidstudio,unity,matlab&theme=dark" alt="Tools" />
 </p>
 
 ---
 
-<h3 align="center">📊 My GitHub Stats</h3>
+<h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=emon6000" alt="emon6000 GitHub Trophies" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=emon6000&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=emon6000&theme=tokyonight&hide_border=true&layout=compact&locale=en" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=emon6000&show_icons=true&locale=en&layout=compact" alt="emon6000 Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=emon6000&theme=tokyonight&hide_border=true" alt="Streak Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emon6000&show_icons=true&locale=en" alt="emon6000 GitHub Stats" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emon6000&" alt="emon6000 Streak Stats" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0e75b6&height=100&section=footer" width="100%" alt="footer" />
